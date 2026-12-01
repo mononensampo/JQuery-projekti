@@ -2,40 +2,34 @@
 
 **Tekijä(t):** Sampo Mononen
 
-## Projektisuunnitelma
 
 ### Projektin idea
 
-
+Ideana on integroida JQuery sekä Tailwind CSS teknologioita projekti 2:sen "Waveform" sovellukseen.
 
 ## Verkkolinkit
 
-- **Julkaistu sovellus:** [Lisää tähän GitHub Pages -osoite](https://yourusername.github.io/your-repository/)
-- **GitHub-repositorio:** (https://github.com/mononensampo/JQuery-projekti)
-- **Projektin videoesittely:** [Lisää tähän videon osoite](https://example.com/)
+- **Julkaistu sovellus:** https://tiny-kangaroo-63bdb5.netlify.app/
+- **GitHub-repositorio:** https://github.com/mononensampo/JQuery-projekti
+- **Projektin videoesittely:** 
 
 ## Tietoja sovelluksesta
 
-**[Projektin nimi]** on verkkosovellus, joka ...
+**[Waveform]** on verkkosovellus, jolla voit etsiä tietoja eri bändeistä ja artisteista. Sovellus hyödyntää lastfm API:a. 
 
-Kuvaile lyhyesti sovelluksen tarkoitus ja tärkeimmät toiminnot.
 
 ## Teknologiat
 
-- HTML – sivun rakenne
-- CSS – ulkoasu ja asettelu
-- JavaScript – toiminnallisuus
+- HTML
+- Tailwind CSS
+- JavaScript
+- JQuery
 - LastFm API avain
 - Netlify deploy 
 
 ## Sovelluksen käyttö
 
-Kirjoita lyhyet käyttöohjeet sovellukselle.
-
-1. Avaa julkaistu sovellus yllä olevasta linkistä.
-2. Täytä lomakkeen kentät.
-3. Lisää, muokkaa, poista tai merkitse kohteita tehdyiksi.
-4. Päivitä sivu ja tarkista, säilyvätkö tiedot selaimessa, jos käytit localStoragea.
+Hae artisteja käyttämällä search kenttää tai käy läpi sivulla olevia oletusartisti sivuja. Klikkaamalla artistin levyä saat kyseisestä levystä lisätietoja.
 
 
 ## Kuvakaappaukset
@@ -47,25 +41,12 @@ Kirjoita lyhyet käyttöohjeet sovellukselle.
 
 ## Oma arvio ja oppimisen reflektointi
 
-Pohdi työtäsi ja oppimisprosessiasi.
 
-- Missä onnistuin?
-- Mikä oli haastavaa?
-- Mitä parantaisin, jos aikaa olisi enemmän?
-- Mitä opin HTML:stä, CSS:stä, JavaScriptistä ja DOM-skriptauksesta?
-- Mikä jäi epäselväksi tai mistä haluaisin oppia lisää?
-- Oma arvio projektista: **xx/10 pistettä**
 
 ## Lähteet
 
-Listaa kaikki projektissa käyttämäsi lähteet, tutoriaalit, kuvat ja koodiesimerkit.
-
-Jos käytit ChatGPT:tä, GitHub Copilotia tai muuta tekoälytyökalua, mainitse se tässä ja kerro lyhyesti, miten se tuki työskentelyäsi.
-
-- [Lähteen tai tutoriaalin nimi](https://example.com/)
-- [Kuvalähde](https://example.com/)
-- Käytetty tekoälytyökalu: ...
-  - Miten työkalua käytettiin: ...
+- Canvas materiaalit
+- Claude tekoäly
 
   ## Lisenssi
 
