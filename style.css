@@ -1,0 +1,68 @@
+/* Suurin osa ulkoasusta tehdään nyt Tailwindin apuluokilla (index.html ja app.js).
+   Tähän tiedostoon jäävät vain asiat, joita apuluokilla ei kannata tehdä:
+   animoitu aaltologo, hero-alueen sumennettu tausta ja levylautasen kuviointi. */
+
+:root {
+  /* Samat värit kuin Tailwindin asetuksissa (index.html), CSS:ää varten */
+  --wine-bright: #9a1300;
+  --ash: #aaaaaa;
+  --snow: #ececec;
+}
+
+html { color-scheme: dark; }
+
+:focus-visible {
+  outline: 3px solid var(--ash);
+  outline-offset: 2px;
+}
+
+/* ---------- Animoitu aaltologo ---------- */
+.wave i {
+  display: block;
+  width: 6px;
+  height: var(--h);
+  border-radius: 3px;
+  background: var(--snow);
+  transform-origin: center;
+  animation: wave calc(0.8s + var(--i) * 0.06s) ease-in-out infinite alternate;
+  animation-delay: calc(var(--i) * -0.17s);
+}
+@keyframes wave {
+  from { transform: scaleY(0.3); }
+  to   { transform: scaleY(1); }
+}
+
+/* ---------- Artistin hero-alue: sumennettu albumikansi taustalla ---------- */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: -40px;
+  z-index: -2;
+  background: var(--cover, none) center / cover;
+  filter: blur(26px) saturate(1.1);
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgba(0, 0, 0, 0.58);
+}
+
+/* ---------- Levylautanen albumin kannen takana ---------- */
+.disc {
+  position: absolute;
+  top: 3%;
+  left: 3%;
+  width: 94%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, var(--ash) 0 3%, var(--wine-bright) 4% 17%, transparent 18%),
+    repeating-radial-gradient(circle, #1c1c1c 0 2px, #333 3px 4px);
+  box-shadow: 0 0 0 1px rgba(170, 170, 170, 0.3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wave i { animation: none; }
+}

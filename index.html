@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Waveform – browse artists and albums</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS (Play CDN). Pidä tämä ennen omaa style.css-tiedostoa. -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    // Tailwindin asetukset: oma väripaletti, fontit, leikkauspiste ja yksi animaatio.
+    tailwind.config = {
+      theme: {
+        extend: {
+          screens: { desk: "821px" },   // sama raja kuin vanhassa @media (max-width: 820px) -säännössä
+          colors: {
+            wine: { DEFAULT: "#7e1303", deep: "#601206", bright: "#9a1300" },
+            ash: "#aaaaaa",
+            snow: "#ececec",
+            mist: "#d0d0d0",
+          },
+          fontFamily: {
+            display: ['"Bricolage Grotesque"', '"Helvetica Neue"', "Arial", "sans-serif"],
+            body: ['"Instrument Sans"', "system-ui", "-apple-system", '"Segoe UI"', "Roboto", "sans-serif"],
+          },
+          keyframes: {
+            slideOut: { to: { transform: "translateX(24%)" } },
+          },
+          animation: {
+            "slide-out": "slideOut 0.7s ease-out 0.15s forwards",
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-black font-body leading-[1.55] text-snow antialiased">
+  <div class="grid min-h-screen grid-cols-1 desk:grid-cols-[300px_1fr]">
+    <aside class="flex flex-col gap-4 bg-wine-deep px-4 py-5 text-snow desk:sticky desk:top-0 desk:h-screen desk:gap-[22px] desk:overflow-y-auto desk:px-[18px] desk:py-7">
+      <header>
+        <div class="flex flex-col gap-3">
+          <span class="wave flex h-8 items-center gap-[5px] desk:h-11" aria-hidden="true">
+            <i style="--i:0;--h:35%"></i>
+            <i style="--i:1;--h:55%"></i>
+            <i style="--i:2;--h:80%"></i>
+            <i style="--i:3;--h:45%"></i>
+            <i style="--i:4;--h:100%"></i>
+            <i style="--i:5;--h:65%"></i>
+            <i style="--i:6;--h:35%"></i>
+            <i style="--i:7;--h:90%"></i>
+            <i style="--i:8;--h:60%"></i>
+            <i style="--i:9;--h:40%"></i>
+            <i style="--i:10;--h:85%"></i>
+            <i style="--i:11;--h:50%"></i>
+            <i style="--i:12;--h:70%"></i>
+            <i style="--i:13;--h:30%"></i>
+          </span>
+          <h1 class="font-display text-[2.2rem] font-extrabold leading-none tracking-[-0.04em] desk:text-5xl">Waveform</h1>
+        </div>
+        <p class="mt-2 text-[0.95rem] text-mist">Pick an artist and look through their catalog</p>
+      </header>
+
+      <form id="search-form" class="flex gap-2" role="search">
+        <input id="search-input" type="search" placeholder="Find another artist" aria-label="Find another artist" autocomplete="off"
+               class="min-w-0 flex-1 rounded-full bg-ash px-3.5 py-2.5 text-black placeholder:text-[#444]">
+        <button type="submit"
+                class="rounded-full bg-black px-4 py-2.5 font-semibold text-snow hover:bg-wine-bright hover:text-white">Find</button>
+      </form>
+
+      <nav aria-label="Artists">
+        <ul id="artist-list" class="flex gap-1.5 overflow-x-auto pb-1.5 desk:flex-col desk:gap-0.5 desk:overflow-visible desk:pb-0"></ul>
+      </nav>
+    </aside>
+
+    <main id="main" class="flex min-w-0 flex-col gap-11 p-[clamp(20px,4vw,48px)]" aria-live="polite" tabindex="-1"></main>
+  </div>
+
+  <dialog id="album-dialog" aria-labelledby="album-title"
+          class="m-auto max-h-[92vh] w-[min(880px,94vw)] overflow-auto rounded-[22px] border-0 bg-wine-deep p-0 text-snow backdrop:bg-black/75 backdrop:backdrop-blur-sm">
+    <div id="album-body"></div>
+  </dialog>
+
+  <!-- jQuery pitää olla ladattuna ennen app.js:ää -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
