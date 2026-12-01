@@ -11,7 +11,7 @@
 ## Verkkolinkit
 
 - **Julkaistu sovellus:** [Lisää tähän GitHub Pages -osoite](https://yourusername.github.io/your-repository/)
-- **GitHub-repositorio:** [Lisää tähän repositorion osoite](https://github.com/yourusername/your-repository)
+- **GitHub-repositorio:** (https://github.com/mononensampo/JQuery-projekti)
 - **Projektin videoesittely:** [Lisää tähän videon osoite](https://example.com/)
 
 ## Tietoja sovelluksesta
@@ -22,11 +22,10 @@ Kuvaile lyhyesti sovelluksen tarkoitus ja tärkeimmät toiminnot.
 
 ## Teknologiat
 
-Kuvaile, mitä teknologioita käytit ja mikä niiden rooli oli projektissasi.
-
 - HTML – sivun rakenne
 - CSS – ulkoasu ja asettelu
 - JavaScript – toiminnallisuus
+- LastFm API avain
 - Netlify deploy 
 
 ## Sovelluksen käyttö
@@ -40,10 +39,6 @@ Kirjoita lyhyet käyttöohjeet sovellukselle.
 
 
 ## Kuvakaappaukset
-
-Lisää tähän vähintään yksi kuvakaappaus toimivasta sovelluksestasi.
-
-Esimerkki kuvan lisäämisestä:
 
 ![Kuvakaappaus sovelluksesta](img/Screenshot.png)
 
