@@ -1,28 +1,12 @@
 # JQuery-projekti
 
-**Tekijä(t):** Kirjoita tähän oma nimesi / tekijöiden nimet
+**Tekijä(t):** Sampo Mononen
 
 ## Projektisuunnitelma
 
 ### Projektin idea
 
-Kuvaile lyhyesti, mitä sovelluksesi tekee ja kenelle se on tarkoitettu.
 
-### Suunnitellut toiminnot
-
-Listaa vähintään kolme sovellukseesi suunniteltua toimintoa:
-
-- Toiminto 1
-- Toiminto 2
-- Toiminto 3
-
-### Rautalankamalli / luonnos
-
-Lisää tähän kuva käsin piirtämästäsi tai digitaalisesti tehdystä sovelluksen luonnoksesta. Luonnoksessa tulee näkyä sovelluksen pääasiallinen näkymä ja tärkeimmät elementit.
-
-Esimerkki kuvan lisäämisestä:
-
-![Rautalankamalli](img/wireframe.png)
 
 ## Verkkolinkit
 
@@ -42,8 +26,8 @@ Kuvaile, mitä teknologioita käytit ja mikä niiden rooli oli projektissasi.
 
 - HTML – sivun rakenne
 - CSS – ulkoasu ja asettelu
-- JavaScript – toiminnallisuus, DOM-skriptaus ja lomakkeiden validointi
-- localStorage – tietojen tallentaminen selaimeen, jos käytit sitä
+- JavaScript – toiminnallisuus
+- Netlify deploy 
 
 ## Sovelluksen käyttö
 
@@ -54,11 +38,6 @@ Kirjoita lyhyet käyttöohjeet sovellukselle.
 3. Lisää, muokkaa, poista tai merkitse kohteita tehdyiksi.
 4. Päivitä sivu ja tarkista, säilyvätkö tiedot selaimessa, jos käytit localStoragea.
 
-## Sovelluksen käynnistäminen paikallisesti
-
-1. Kloonaa tai lataa tämä repositorio omalle koneellesi.
-2. Avaa projektikansio.
-3. Avaa `index.html` selaimessa.
 
 ## Kuvakaappaukset
 
@@ -68,20 +47,8 @@ Esimerkki kuvan lisäämisestä:
 
 ![Kuvakaappaus sovelluksesta](img/screenshot.png)
 
-## Tunnetut virheet / puutteet
+ **Ei tunnettuja virheitä.**
 
-Kerro, jos sovelluksessa on tunnettuja virheitä, puuttuvia toimintoja tai muita rajoituksia.
-
-Jos tunnettuja virheitä ei ole, kirjoita: **Ei tunnettuja virheitä.**
-
-## Työn jakautuminen
-
-*Täytä tämä osio vain, jos teit projektin parityönä.*
-
-Kuvaile, miten työ jakautui ja miten yhteistyö sujui.
-
-- Tekijä 1: ...
-- Tekijä 2: ...
 
 ## Oma arvio ja oppimisen reflektointi
 
@@ -94,7 +61,7 @@ Pohdi työtäsi ja oppimisprosessiasi.
 - Mikä jäi epäselväksi tai mistä haluaisin oppia lisää?
 - Oma arvio projektista: **xx/10 pistettä**
 
-## Lähteet ja kiitokset
+## Lähteet
 
 Listaa kaikki projektissa käyttämäsi lähteet, tutoriaalit, kuvat ja koodiesimerkit.
 
