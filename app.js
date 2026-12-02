@@ -1,8 +1,5 @@
-// Vaatii, että jQuery ladataan index.html:ssä ENNEN tätä tiedostoa.
-// Ulkoasu tehdään Tailwindin apuluokilla, jotka on kirjoitettu suoraan alla oleviin HTML-pohjiin.
-// Tailwind CDN huomaa dynaamisesti lisätyt luokat automaattisesti.
 
-// Artistit, jotka näkyvät listassa sivun avautuessa. Muokkaa vapaasti.
+// Artistit, jotka näkyvät listassa sivun avautuessa.
 const DEFAULT_ARTISTS = [
   "Radiohead", "Daft Punk", "Björk", "Kendrick Lamar", "Taylor Swift",
   "Nightwish", "Queen", "Massive Attack", "Billie Eilish",
@@ -26,7 +23,7 @@ let albumRequest = 0;
 // Ohitetaan häivytysanimaatio, jos käyttäjä on valinnut vähennetyn liikkeen.
 const motionOk = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-/* ---------- Tailwind-luokat, joita käytetään monessa paikassa ---------- */
+/* ---------- Tailwind-luokat ---------- */
 const ui = {
   sectionTitle: "mb-4 font-display text-[1.6rem] font-bold tracking-[-0.02em]",
   statsRow: "flex flex-wrap gap-x-6 gap-y-1.5",

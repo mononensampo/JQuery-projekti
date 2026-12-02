@@ -15,7 +15,7 @@ Ideana on integroida JQuery sekä Tailwind CSS teknologioita projekti 2:sen "Wav
 
 ## Tietoja sovelluksesta
 
-**[Waveform]** on verkkosovellus, jolla voit etsiä tietoja eri bändeistä ja artisteista. Sovellus hyödyntää lastfm API:a. 
+**Waveform** on verkkosovellus, jolla voit etsiä tietoja eri bändeistä ja artisteista. Sovellus hyödyntää lastfm API:a ja hakee artisteille kuvat AudioDB:stä. Sovelluksessa jQuery hoitaa DOM-päivitykset, API-kutsut, tapahtumankuuntelijat ja häivytysefektit, kun taas Tailwind CSS rakentaa asettelun ja ulkoasun. Pienempi osa erikoisefekteistä, kuten animoitu logo, sumennettu kansitausta ja levylautanen, on toteutettu erillisessä style.css-tiedostossa.
 
 
 ## Teknologiat
@@ -24,7 +24,7 @@ Ideana on integroida JQuery sekä Tailwind CSS teknologioita projekti 2:sen "Wav
 - Tailwind CSS
 - JavaScript
 - JQuery
-- LastFm API avain
+- LastFm API avain sekä AudioDB:n kuvat
 - Netlify deploy 
 
 ## Sovelluksen käyttö
@@ -46,11 +46,4 @@ Hae artisteja käyttämällä search kenttää tai käy läpi sivulla olevia ole
 ## Lähteet
 
 - Canvas materiaalit
-- Claude tekoäly
-
-  ## Lisenssi
-
-Tämä projekti on lisensoitu MIT-lisenssillä.
-
-Lisätietoa lisenssin lisäämisestä GitHub-projektiin:
-https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/adding-a-license-to-a-repository
+- Claude tekoäly (hyödynnetty debuggaamisessa sekä verkkosivun ulkonäön toteuttammisessa)
