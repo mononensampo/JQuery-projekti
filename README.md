@@ -34,14 +34,14 @@ Hae artisteja käyttämällä search kenttää tai käy läpi sivulla olevia ole
 
 ## Kuvakaappaukset
 
-(img/Screenshot.png)
+![Kuvakaappaus sovelluksesta](img/Screenshot.png)
 
  **Ei tunnettuja virheitä.**
 
 
 ## Oma arvio ja oppimisen reflektointi
 
-Projektia tehdessä pääsin hiomaan projekti 2:sessa tehtyä sovellusta. Opin uutta ulkoisten kirjastojen käytöstä. Olen varsin tyytyväinen lopputulokseen.
+Projektia tehdessä pääsin hiomaan projekti 2:sessa tehtyä sovellusta. Opin uutta ulkoisten kirjastojen käytöstä. Olen varsin tyytyväinen 
 
 ## Lähteet
 
