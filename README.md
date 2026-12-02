@@ -34,16 +34,16 @@ Hae artisteja käyttämällä search kenttää tai käy läpi sivulla olevia ole
 
 ## Kuvakaappaukset
 
-![Kuvakaappaus sovelluksesta](img/Screenshot.png)
+(img/Screenshot.png)
 
  **Ei tunnettuja virheitä.**
 
 
 ## Oma arvio ja oppimisen reflektointi
 
-
+Projektia tehdessä pääsin hiomaan projekti 2:sessa tehtyä sovellusta. Opin uutta ulkoisten kirjastojen käytöstä. Olen varsin tyytyväinen lopputulokseen.
 
 ## Lähteet
 
 - Canvas materiaalit
-- Claude tekoäly (hyödynnetty debuggaamisessa sekä verkkosivun ulkonäön toteuttammisessa)
+- Claude tekoäly (hyödynnetty javascriptin tuottamisessa, debuggaamisessa sekä verkkosivun ulkonäön toteuttammisessa)
