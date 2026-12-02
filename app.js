@@ -103,9 +103,7 @@ async function lastfm(method, params = {}) {
   return data;
 }
 
-/* ---------- Artistikuvat (TheAudioDB) ----------
-   Last.fm lopetti oikeiden artistikuvien tarjoamisen, joten kuvat haetaan TheAudioDB:stä.
-   "123" on TheAudioDB:n yhteinen ilmainen testiavain (kutsumäärää rajoitettu). */
+/* ---------- Artistikuvat (TheAudioDB) ---------- */
 const AUDIODB_KEY = "123";
 const photoCache = new Map();
 
@@ -376,8 +374,7 @@ function renderMissingKey() {
 }
 
 /* ---------- Tapahtumat ---------- */
-// Delegoidut kuuntelijat: ne toimivat edelleen, kun sisältö piirretään uudelleen.
-// Käytetään .attr()-metodia .data()-metodin sijaan, koska .data() muuttaa arvot kuten "311" numeroiksi.
+
 $("#artist-list").on("click", "[data-artist]", function () {
   selectArtist($(this).attr("data-artist"));
 });
